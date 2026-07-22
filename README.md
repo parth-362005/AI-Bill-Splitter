@@ -95,16 +95,4 @@ This project helped me learn:
 
 ---
 
-## 👨‍💻 Author
 
-**Parth Kulkarni**
-
-GitHub: https://github.com/YOUR_USERNAME
-
-LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
-
----
-
-## ⭐ If you like this project
-
-Give it a ⭐ on GitHub!
